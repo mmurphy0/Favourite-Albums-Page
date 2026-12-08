@@ -1,8 +1,8 @@
 var img_index = 0
 
-const whatsthestorymorningglory_images = ["../assets/images/whatsthestorymorningglory.jpg", "../assets/images/whatsthestorymorningglory-back.jpg"]
+const whatsthestorymorningglory_images = ["../Assets/images/whatsthestorymorningglory.jpg", "../Assets/images/whatsthestorymorningglory-back.jpg"]
 
-const definitelymaybe_images = ["../assets/images/definitelymaybe.jpg","../assets/images/definitelymaybe-back.jpg"]
+const definitelymaybe_images = ["../Assets/images/definitelymaybe.jpg","../Assets/images/definitelymaybe-back.jpg"]
 
 
 function next(images, image) {
