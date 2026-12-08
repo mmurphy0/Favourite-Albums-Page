@@ -32,6 +32,7 @@ I created this project to improve my web development skills and to create someth
   ┣━ css/
   ┃   ┣━ index/
   ┃   ┗━ album pages/
+  ┣━ js/
   ┣━ documentation/
   ┣━ pages/
   ┣━ index.html
