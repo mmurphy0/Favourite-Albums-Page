@@ -56,6 +56,13 @@ li {
     border-radius: 30px;
 }
 
+@media (max-width: 600px) {
+    .centrepage {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+}
+
 .left {
     display: flex;
     flex-direction: column;
