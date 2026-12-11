@@ -17,9 +17,14 @@ I created this project to improve my web development skills and to create someth
 <img src="Assets/screenshots/albumpage_screenshot.jpg" width="700">
 
 ## Tech Stack
-- HTML
+Frontend:
+HTML5, CSS3, JavaScript
 
-- CSS
+Backend:
+Cloudflare Workers
+
+Version Control:
+Git, GitHub
 
 ## File Structure
 ```text
@@ -38,7 +43,6 @@ I created this project to improve my web development skills and to create someth
   ┣━ index.html
   ┣━ README.md
   ┗━ .gitignore
-
 ```
 
 ## Installation & Usage
