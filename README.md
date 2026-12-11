@@ -17,13 +17,13 @@ I created this project to improve my web development skills and to create someth
 <img src="Assets/screenshots/albumpage_screenshot.jpg" width="700">
 
 ## Tech Stack
-Frontend:
+<b>Frontend:</b>
 HTML5, CSS3, JavaScript
 
-Backend:
+<b>Backend:</b>
 Cloudflare Workers
 
-Version Control:
+<b>Version Control:</b>
 Git, GitHub
 
 ## File Structure
